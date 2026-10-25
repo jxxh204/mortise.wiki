@@ -6,7 +6,7 @@
 
 ## 문서 안내
 
-- [엔진 사전조사 — React·Vue·Svelte와 유사 프레임워크](Engine-Research)
+- [엔진 사전조사 — React·Vue·Svelte와 유사 프레임워크](https://github.com/jxxh204/mortise/wiki/Engine%E2%80%90Research)
 
 ## 핵심 아이디어
 
